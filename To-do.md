@@ -5,3 +5,4 @@ To-do:
 * Check all other places where can_contain should be replaced with can_contain_directly.
 * Snup: "Wait, damn. There's both inventory_holster_preset and holster_inventory_preset. The second one doesn't seem to be used?"
 * Item_Locations getting lost during autosaves. Wasn't able to figure this out, and it's not the biggest issue in the world. Except for inserting, which crashes, make sure my PR fix of that gets through.
+* Test AIM inserting from moving vehicle, stealing, etc., the same checks pickup_activity does.
