@@ -4,3 +4,4 @@ To-do:
 * Insert menu ignores a container's volume limits if it has smaller containers inside that could accept it. Throws an error if attempted. AIM changes fix this, but the insert menu will still erroneously show those items. Rather than remove that, the player should have the option to insert to sub-containers via a popup asking them.
 * Check all other places where can_contain should be replaced with can_contain_directly.
 * Snup: "Wait, damn. There's both inventory_holster_preset and holster_inventory_preset. The second one doesn't seem to be used?"
+* Item_Locations getting lost during autosaves. Wasn't able to figure this out, and it's not the biggest issue in the world. Except for inserting, which crashes, make sure my PR fix of that gets through.
