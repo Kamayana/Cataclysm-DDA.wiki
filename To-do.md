@@ -1,5 +1,5 @@
 To-do:
-* Baseballs fitting in plastic bottles, give them HARD.
+* Baseballs fitting in plastic bottles, give them HARD. Probably many other things as well - there's already a convo about books getting stuffed in bottles for instance.
 * Picking items up bypassing a container's weight limit if there are smaller containers inside that they're going into. Also affects insert, but the AIM changes fix that.
 * Insert menu ignores a container's volume limits if it has smaller containers inside that could accept it. Throws an error if attempted. AIM changes fix this, but the insert menu will still erroneously show those items. Rather than remove that, the player should have the option to insert to sub-containers via a popup asking them.
 * Check all other places where can_contain should be replaced with can_contain_directly.
