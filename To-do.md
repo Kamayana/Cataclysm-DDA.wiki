@@ -8,3 +8,4 @@ To-do:
 * Test AIM inserting from moving vehicle, stealing, etc., the same checks pickup_activity does.
 * Make container weight/volume display take valid pockets into consideration, so a backback with only carabiner pockets remaining won't act as though it can accept a rock. The insert menu does this already.
 * Move all loses target when moving a corpse.
+* Refine move all to not enough room spot, it's dropping things on the pavement/beneath you right now.
