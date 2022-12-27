@@ -12,4 +12,4 @@ To-do:
 
 Other to-do:
 * Plungers having rubber.
-* Basic archery training not training basic archer's form.
+* Practice recipes should maybe specify they train the proficiencies, rather than just saying they're "missing".
