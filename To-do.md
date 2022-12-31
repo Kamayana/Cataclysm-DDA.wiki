@@ -14,3 +14,4 @@ To-do:
 * Practice recipes should maybe specify they train the proficiencies, rather than just saying they're "missing".
 * "Toggle Music" bind option in quick action menu.
 * Pocket whitelist item assignment shows pseudo items.
+* magic.md spray misspelling
