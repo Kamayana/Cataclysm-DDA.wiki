@@ -15,3 +15,4 @@ To-do:
 * "Toggle Music" bind option in quick action menu.
 * Pocket whitelist item assignment shows pseudo items.
 * magic.md spray misspelling
+* 6 minutes is still too much time for taking down things like the standing lamp.
