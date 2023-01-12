@@ -17,3 +17,4 @@ To-do:
 * magic.md spray misspelling
 * 6 minutes is still too much time for taking down things like the standing lamp.
 * Allow peeking out of hiding places.
+* display.cpp 669, {to_translation( "weariness description", "Very" ), c_red }, change "Very" for something better. Strained, Overwork, Fatigued, many options.
