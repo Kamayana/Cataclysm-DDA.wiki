@@ -19,3 +19,4 @@ To-do:
 * Allow peeking out of hiding places.
 * display.cpp 669, {to_translation( "weariness description", "Very" ), c_red }, change "Very" for something better. Strained, Overwork, Fatigued, many options. And Extreme should probably be c_white_red.
 * Add ° to temperature displays, #649 of weather.cpp. And fix how temp doesn't even fit in Narrow.
+* AIM: moving liquids from inside bottles shows a message about "spilt" liquids. Should handle along with fixing other liquid interactions.
