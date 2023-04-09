@@ -23,3 +23,4 @@ To-do:
 * Perhaps use "ret_val<void> Character::can_wear()"-style handling of insert failures? Or make better use of "make_failure( nullptr, pocket_contain_code.str() )"?
 * Reword const std::string &explain = string_format( _( "Can't stash %s while it's not empty" )
 * No documentation on "APPLIANCE" vp flag.
+* Tow cables don't check for length if moving the towed vehicle.
