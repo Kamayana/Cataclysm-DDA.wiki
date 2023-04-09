@@ -7,7 +7,6 @@ To-do:
 * Item_Locations getting lost during autosaves. Wasn't able to figure this out, and it's not the biggest issue in the world. Except for inserting, which crashes, make sure my PR fix of that gets through.
 * Test AIM inserting from moving vehicle, stealing, etc., the same checks pickup_activity does.
 * Make container weight/volume display take valid pockets into consideration, so a backback with only carabiner pockets remaining won't act as though it can accept a rock. The insert menu does this already.
-* Move all loses target when moving a corpse.
 * Refine move all to not enough room spot, it's dropping things on the pavement/beneath you right now.
 * Charged items don't show "destination area has too many items" warning, it just silently fails.
 * Plungers having rubber.
