@@ -23,3 +23,4 @@ To-do:
 * Reword const std::string &explain = string_format( _( "Can't stash %s while it's not empty" )
 * No documentation on "APPLIANCE" vp flag.
 * Tow cables don't check for length if moving the towed vehicle.
+* i_add_or_drop and put_into_vehicle_or_drop are separate, add an i_add_or_put_into_vehicle_or_drop
