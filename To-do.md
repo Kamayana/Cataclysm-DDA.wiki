@@ -24,3 +24,4 @@ To-do:
 * No documentation on "APPLIANCE" vp flag.
 * Tow cables don't check for length if moving the towed vehicle.
 * i_add_or_drop and put_into_vehicle_or_drop are separate, add an i_add_or_put_into_vehicle_or_drop
+* insert_item_activity_actor processes items in the opposite order as wear/pickup/move and it's annoying
